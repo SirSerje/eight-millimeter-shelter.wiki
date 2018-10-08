@@ -1,0 +1,1 @@
+[Wiki content](https://github.com/SirSerje/eight-millimeter-shelter/wiki/index)
